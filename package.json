@@ -1,0 +1,18 @@
+{
+  "name": "cicd-lab",
+  "version": "1.0.0",
+  "description": "DevOps Lab 7 - CI/CD with GitHub Actions and Jenkins",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
